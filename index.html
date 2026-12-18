@@ -1,100 +1,233 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bright Future Home Tuition | Srinagar</title>
-<meta name="description" content="Bright Future Home Tuition in Srinagar. Quality home tuition for Nursery to Class 8. All Subjects.">
+<meta name="description" content="Bright Future Home Tuition in Srinagar. Personalised home tuition for Nursery to Class 8 in All Subjects.">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;color:#17233d;line-height:1.6}
-header{background:#101d3a;color:white;padding:22px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:22px;font-weight:bold;color:#e7bd65}
-nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
-.hero{background:linear-gradient(120deg,#101d3a,#243d68);color:white;padding:100px 8%;text-align:center}
-.hero h1{font-size:44px;margin-bottom:15px}
-.hero p{font-size:18px;max-width:650px;margin:0 auto 25px;color:#e2e8f0}
-.btn{display:inline-block;background:#e7bd65;color:#14213d;padding:13px 27px;border-radius:5px;text-decoration:none;font-weight:bold}
-section{padding:70px 8%;text-align:center}
-h2{font-size:30px;color:#14213d;margin-bottom:18px}
-.intro{max-width:750px;margin:auto;color:#596579}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px}
-.card{padding:28px 20px;background:#f5f7fb;border-radius:10px;border-bottom:3px solid #d7ad55}
-.card h3{color:#17294d;margin-bottom:10px}
-.gold{color:#b68a36;font-size:28px;margin-bottom:10px}
-.dark{background:#101d3a;color:white}
-.dark h2{color:#e7bd65}
-.dark p{color:#e4e9f2}
-.contact{background:#f5f7fb}
-footer{background:#0b1429;color:#dce2ed;text-align:center;padding:22px;font-size:14px}
-@media(max-width:600px){
-header{justify-content:center;gap:15px}
-nav{text-align:center}
-nav a{display:inline-block;margin:5px}
-.hero{padding:75px 6%}
-.hero h1{font-size:32px}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#26352d;line-height:1.7;background:#fff}
+header{background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;box-shadow:0 2px 12px #0000000c;position:sticky;top:0;z-index:10}
+.logo{font-size:21px;font-weight:bold;color:#176b45}
+.tagline{font-size:11px;color:#738278;letter-spacing:2px}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:#35483d;text-decoration:none;font-size:14px;font-weight:600}
+nav a:hover{color:#218653}
+.hero{background:#edf6ef;padding:75px 7%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px}
+.hero h1{font-size:45px;line-height:1.2;color:#174d35;margin:12px 0 18px}
+.hero p{font-size:17px;color:#5d7064;margin-bottom:25px}
+.eyebrow{color:#238653;font-weight:bold;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+.hero img,.about-img{width:100%;height:350px;object-fit:cover;border-radius:18px}
+.btn{display:inline-block;background:#197447;color:white;padding:13px 25px;border-radius:7px;text-decoration:none;font-weight:bold}
+.btn:hover{background:#125c37}
+section{padding:70px 7%}
+.section-heading{text-align:center;max-width:720px;margin:0 auto 35px}
+h2{font-size:32px;color:#174d35;line-height:1.3;margin:10px 0 15px}
+.intro{color:#68786e}
+.about{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:45px}
+.about-img{height:340px}
+.points{margin-top:20px}
+.points p{margin:9px 0;color:#43594a}
+.points span{color:#218653;font-weight:bold;margin-right:8px}
+.support{background:#f5f8f5}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;padding:28px 23px;border-radius:12px;border:1px solid #e6eee7;box-shadow:0 5px 18px #153e2510}
+.card h3{color:#205c3c;margin:10px 0}
+.number{font-size:25px;font-weight:bold;color:#29915a}
+.card p{color:#68786e;font-size:15px}
+.approach{background:#edf6ef}
+.aim{text-align:center;max-width:780px;margin:auto}
+.contact{background:#f5f8f5}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
+.contact-info,.enquiry-form{background:white;padding:28px;border-radius:12px;border:1px solid #e6eee7}
+.contact-info h3{color:#205c3c;margin:15px 0 5px}
+.enquiry-form label{display:block;font-weight:bold;font-size:14px;margin:13px 0 5px}
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea{width:100%;padding:12px;border:1px solid #d5e0d7;border-radius:6px;font:inherit;background:#fff}
+.enquiry-form textarea{min-height:100px;resize:vertical}
+.enquiry-form button{border:0;cursor:pointer;font-size:15px;margin-top:18px;width:100%}
+footer{background:#16442f;color:#e5f1e8;text-align:center;padding:24px;font-size:14px}
+@media(max-width:750px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center;gap:14px}
+.hero,.about,.contact-grid{grid-template-columns:1fr}
+.hero{padding:55px 6%}
+.hero h1{font-size:34px}
+.hero img{height:260px}
 section{padding:55px 6%}
+h2{font-size:27px}
+.cards{grid-template-columns:1fr}
+.about-img{height:260px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
+<div>
 <div class="logo">Bright Future Home Tuition</div>
+<div class="tagline">LEARN · GROW · SUCCEED</div>
+</div>
 <nav>
 <a href="#home">Home</a>
 <a href="#about">About</a>
-<a href="#subjects">Subjects</a>
+<a href="#support">Our Support</a>
 <a href="#contact">Contact</a>
+<a href="#contact">Enquire Now</a>
 </nav>
 </header>
 
+<main>
 <div class="hero" id="home">
-<h1>Building Bright Futures Through Education</h1>
-<p>Quality home tuition and personalised learning support for students from Nursery to Class 8.</p>
-<a class="btn" href="#contact">Explore Our Tuition</a>
+<div>
+<div class="eyebrow">A supportive place to learn</div>
+<h1>Helping young minds grow with confidence.</h1>
+<p>Personalised home tuition for students from Nursery to Class 8, with caring guidance and learning support across all subjects.</p>
+<a class="btn" href="#contact">Enquire About Tuition</a>
+</div>
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1100&q=85" alt="Student learning and reading at a desk">
 </div>
 
 <section id="about">
-<h2>Welcome to Bright Future Home Tuition</h2>
-<p class="intro">We believe every child has the potential to achieve great things. Our focus is on building strong foundations, improving understanding and helping students learn with confidence in a supportive environment.</p>
+<div class="about">
+<img class="about-img" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85" alt="Students studying in a learning environment">
+<div>
+<div class="eyebrow">About Bright Future</div>
+<h2>Every child deserves the support to do their best.</h2>
+<p class="intro">At Bright Future Home Tuition, we believe every child has the potential to achieve great things. We focus on clear explanations, strong foundations and a positive learning experience.</p>
+<p class="intro" style="margin-top:14px">Our aim is to help students understand what they learn, grow in confidence and make steady academic progress.</p>
+<div class="points">
+<p><span>✓</span> Support for Nursery to Class 8</p>
+<p><span>✓</span> Learning support in All Subjects</p>
+<p><span>✓</span> Personal attention and guidance</p>
+</div>
+</div>
+</div>
 </section>
 
-<section id="subjects" style="background:#f5f7fb">
-<h2>Our Academic Support</h2>
-<p class="intro">We provide learning support designed around each student's academic needs.</p>
+<section class="support" id="support">
+<div class="section-heading">
+<div class="eyebrow">Academic support</div>
+<h2>A thoughtful approach to learning</h2>
+<p class="intro">Support designed to help students strengthen their understanding and develop good learning habits.</p>
+</div>
 <div class="cards">
-<div class="card"><div class="gold">01</div><h3>Nursery to Class 8</h3><p>Learning support for school students across different grade levels.</p></div>
-<div class="card"><div class="gold">02</div><h3>All Subjects</h3><p>Complete academic support across all subjects.</p></div>
-<div class="card"><div class="gold">03</div><h3>Personal Attention</h3><p>Focused guidance to help students understand and improve.</p></div>
+<div class="card">
+<div class="number">01</div>
+<h3>Nursery to Class 8</h3>
+<p>Age-appropriate learning support for students across these grade levels.</p>
+</div>
+<div class="card">
+<div class="number">02</div>
+<h3>All Subjects</h3>
+<p>Academic guidance across all subjects, supporting everyday school learning.</p>
+</div>
+<div class="card">
+<div class="number">03</div>
+<h3>Personal Attention</h3>
+<p>Focused guidance that helps students ask questions and understand concepts.</p>
+</div>
 </div>
 </section>
 
 <section>
-<h2>Why Choose Us?</h2>
+<div class="section-heading">
+<div class="eyebrow">The Bright Future approach</div>
+<h2>A positive foundation for progress</h2>
+<p class="intro">We value patience, consistency and an encouraging environment where students can learn with confidence.</p>
+</div>
 <div class="cards">
-<div class="card"><h3>Individual Attention</h3><p>Every student's learning needs matter.</p></div>
-<div class="card"><h3>Strong Foundations</h3><p>We focus on clear concepts and better understanding.</p></div>
-<div class="card"><h3>Supportive Learning</h3><p>A positive approach that encourages confidence and progress.</p></div>
+<div class="card">
+<h3>Individual Attention</h3>
+<p>We recognise that every student learns differently and deserves thoughtful guidance.</p>
+</div>
+<div class="card">
+<h3>Strong Foundations</h3>
+<p>We focus on understanding concepts clearly rather than simply memorising answers.</p>
+</div>
+<div class="card">
+<h3>Supportive Learning</h3>
+<p>We encourage curiosity, confidence and steady improvement through learning.</p>
+</div>
 </div>
 </section>
 
-<section class="dark">
-<h2>Our Aim</h2>
+<section class="approach">
+<div class="aim">
+<div class="eyebrow">Our aim</div>
+<h2>Learning today. Confidence for tomorrow.</h2>
 <p>To make learning meaningful, build confidence and help every student move towards a brighter future.</p>
+</div>
 </section>
 
 <section class="contact" id="contact">
-<h2>Contact & Location</h2>
-<p class="intro">Bright Future Home Tuition</p>
-<p class="intro">Padshahi Bagh, Srinagar, Jammu & Kashmir</p>
-<p class="intro">Monday – Saturday: 4:00 PM – 6:30 PM</p>
-<p class="intro">Sunday: Closed</p>
+<div class="section-heading">
+<div class="eyebrow">Get in touch</div>
+<h2>Enquire about home tuition</h2>
+<p class="intro">Interested in learning support for your child? Share a few details using the form. We will receive your enquiry by email.</p>
+</div>
+
+<div class="contact-grid">
+<div class="contact-info">
+<h3>Location</h3>
+<p>Padshahi Bagh, Srinagar, Jammu & Kashmir</p>
+<h3>Teaching hours</h3>
+<p>Monday – Saturday: 4:00 PM – 6:30 PM</p>
+<p>Sunday: Closed</p>
+<h3>Enquiry</h3>
+<p>Use the form to share your tuition enquiry.</p>
+</div>
+
+<form class="enquiry-form" action="https://formsubmit.co/brightfuturehometuition9@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New Bright Future Home Tuition Enquiry">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_template" value="table">
+
+<label for="parent">Parent / Guardian Name *</label>
+<input id="parent" type="text" name="Parent / Guardian Name" required>
+
+<label for="student">Student Name *</label>
+<input id="student" type="text" name="Student Name" required>
+
+<label for="class">Class *</label>
+<select id="class" name="Class" required>
+<option value="">Select class</option>
+<option>Nursery</option>
+<option>LKG</option>
+<option>UKG</option>
+<option>Class 1</option>
+<option>Class 2</option>
+<option>Class 3</option>
+<option>Class 4</option>
+<option>Class 5</option>
+<option>Class 6</option>
+<option>Class 7</option>
+<option>Class 8</option>
+</select>
+
+<label for="phone">Contact Number *</label>
+<input id="phone" type="tel" name="Contact Number" required>
+
+<label for="subjects">Subjects</label>
+<input id="subjects" type="text" name="Subjects" value="All Subjects">
+
+<label for="message">Message</label>
+<textarea id="message" name="Message" placeholder="Write your enquiry here..."></textarea>
+
+<p style="font-size:12px;color:#718075;margin-top:12px">Your details will only be used to respond to this tuition enquiry.</p>
+<button class="btn" type="submit">Send Enquiry</button>
+</form>
+</div>
 </section>
+</main>
 
 <footer>
 <p>© 2026 Bright Future Home Tuition. All Rights Reserved.</p>
-<p>Srinagar, Jammu & Kashmir</p>
+<p>Padshahi Bagh, Srinagar, Jammu & Kashmir</p>
 </footer>
 
 </body>

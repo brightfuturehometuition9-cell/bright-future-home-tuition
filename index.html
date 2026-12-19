@@ -200,19 +200,16 @@ h2{font-size:27px}
 </div>
 </div>
 
-<form class="enquiry-form" action="https://formsubmit.co/77f909289551e022f4399af15304c815" method="POST">
-<input type="hidden" name="_subject" value="New Bright Future Home Tuition Enquiry">
-<input type="hidden" name="_captcha" value="true">
-<input type="hidden" name="_template" value="table">
+<form class="enquiry-form" action="https://script.google.com/macros/s/AKfycbw_v-AEqcYsiDCxC8Py_XVak2Oojf6SEfzl3F76KTbz-RpSg00rH8ncCNJTB5rIUkW8/exec" method="POST">
 
 <label for="parent">Parent / Guardian Name *</label>
-<input id="parent" type="text" name="Parent / Guardian Name" required>
+<input id="parent" type="text" name="parentName" required>
 
 <label for="student">Student Name *</label>
-<input id="student" type="text" name="Student Name" required>
+<input id="student" type="text" name="studentName" required>
 
 <label for="class">Class *</label>
-<select id="class" name="Class" required>
+<select id="class" name="studentClass" required>
 <option value="">Select class</option>
 <option>Nursery</option>
 <option>LKG</option>
@@ -228,13 +225,13 @@ h2{font-size:27px}
 </select>
 
 <label for="phone">Contact Number *</label>
-<input id="phone" type="tel" name="Contact Number" required>
+<input id="phone" type="tel" name="contact" pattern="[0-9+() -]{7,20}" required>
 
 <label for="subjects">Subjects</label>
-<input id="subjects" type="text" name="Subjects" value="All Subjects">
+<input id="subjects" type="text" name="subjects" value="All Subjects">
 
 <label for="message">Message</label>
-<textarea id="message" name="Message" placeholder="Write your enquiry here..."></textarea>
+<textarea id="message" name="message" placeholder="Write your enquiry here..."></textarea>
 
 <p style="font-size:12px;color:#718075;margin-top:12px">Your details will only be used to respond to this tuition enquiry.</p>
 
